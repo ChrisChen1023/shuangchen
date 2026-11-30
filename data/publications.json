@@ -99,7 +99,7 @@
     "authors": "Ruochen Li, Shuang Chen, Wenke E, Farshad Arvin, Amir Atapour-Abarghouei",
     "venue": "BMVC",
     "year": 2026,
-    "status": "accepted",
+    "status": "published",
     "topics": [
       "vision",
       "video"
@@ -112,7 +112,15 @@
     "links": [
       {
         "label": "Paper",
+        "url": "https://bmvc2026.bmva.org/proceedings/papers/paper_01448/"
+      },
+      {
+        "label": "arXiv",
         "url": "https://arxiv.org/abs/2608.12187"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.5244/C.40.338"
       }
     ]
   },
