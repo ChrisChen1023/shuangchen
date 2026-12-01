@@ -432,7 +432,7 @@
       "CORE A",
       "Oral · top 8.2% of 2,458"
     ],
-    "citations": 55,
+    "citations": 56,
     "citationsAsOf": "2026"
   },
   {
@@ -460,8 +460,8 @@
     "metrics": [
       "CORE A*"
     ],
-    "citations": null,
-    "citationsAsOf": null
+    "citations": 1,
+    "citationsAsOf": "2026"
   },
   {
     "id": "music-chatbots",
@@ -657,7 +657,7 @@
       "Impact Factor 13.9",
       "JCR Q1"
     ],
-    "citations": 27,
+    "citations": 29,
     "citationsAsOf": "2026"
   },
   {

@@ -5,14 +5,14 @@ Citation counts on the site are a dated snapshot of the owner's public Google Sc
 `node scripts/update-citations.mjs` reads the public profile page, updates both data files and the block below, and re-renders `index.html`; it writes nothing when no figure, snapshot year or displayed month changed, and refuses to update from a blocked or partial page. A scheduled task runs it daily (see the README). `--dry-run` only reports the differences.
 
 <!-- SCHOLAR:START -->
-Snapshot taken on 29 November 2026 by `scripts/update-citations.mjs`: 325 citations, h-index 8, i10-index 8.
+Snapshot taken on 1 December 2026 by `scripts/update-citations.mjs`: 329 citations, h-index 8, i10-index 8.
 
 | Record | Google Scholar entry | Citations |
 |---|---|---|
 | hint | Hint: High-quality inpainting transformer with mask-aware encoding and enhanced attention | 121 |
-| sem-net | SEM-Net: efficient pixel modelling for image inpainting with spatially enhanced SSM | 55 |
+| sem-net | SEM-Net: efficient pixel modelling for image inpainting with spatially enhanced SSM | 56 |
 | mxt | Mxt: Mamba x transformer for image inpainting | 40 |
-| artistic-images-survey | Artificial intelligence for geometry-based feature extraction, analysis and synthesis in artistic images: a survey: M. Vijendran et al. | 27 |
+| artistic-images-survey | Artificial intelligence for geometry-based feature extraction, analysis and synthesis in artistic images: a survey: M. Vijendran et al. | 29 |
 | geohoi | Geometric features enhanced human–object interaction detection | 18 |
 | daevi | Depth-aware endoscopic video inpainting | 11 |
 | inclg | INCLG: Inpainting for non-cleft lip generation with a multi-task image processing network | 10 |
@@ -25,6 +25,7 @@ Snapshot taken on 29 November 2026 by `scripts/update-citations.mjs`: 325 citati
 | masc-pose | Motion-Adaptive Multi-Scale Temporal Modelling with Skeleton-Constrained Spatial Graphs for Efficient 3D Human Pose Estimation | 2 |
 | micro-robots | Deep Learning-Enhanced Visual Monitoring in Hazardous Underwater Environments with a Swarm of Micro-Robots | 2 |
 | boost | BOOST: Out-of-distribution-informed adaptive sampling for bias mitigation in stylistic convolutional neural networks | 1 |
+| bcqlm | BcQLM: Efficient Vision-Language Understanding with Distilled Q-Gated Cross-Modal Fusion | 1 |
 
-Listed on Scholar without a citation count: uiesnn, bcqlm. Not yet indexed by Scholar: cpvb-rg, sandbar, expert-agent-routing, hstgformer, bumblebee-olfaction. Scholar entries outside the publication list are ignored: "Supplementary material-SEM-Net: Efficient Pixel Modelling for image inpainting with Spatially Enhanced SSM".
+Listed on Scholar without a citation count: uiesnn. Not yet indexed by Scholar: cpvb-rg, sandbar, expert-agent-routing, hstgformer, bumblebee-olfaction. Scholar entries outside the publication list are ignored: "Supplementary material-SEM-Net: Efficient Pixel Modelling for image inpainting with Spatially Enhanced SSM".
 <!-- SCHOLAR:END -->
